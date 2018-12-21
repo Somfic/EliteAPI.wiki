@@ -35,3 +35,34 @@ Finally, we can add the pressing `J` (or whatever your keybinding for jumping is
 Okay, now everything should be set up. This command updates the values, then checks whether we're massed locked by checking the value called `EliteAPI.MASSLOCKED`, and if we're not, it will press our jumping key. If you'd like to you can of course expand this command by having VA respond back to you when we're massed lock using an `else statement`.
 
 Now head out into the void and test it out!
+
+## Supported tokens
+`{BOOL:EliteAPI.Docked}
+{BOOL:EliteAPI.Landed}
+{BOOL:EliteAPI.Gear}
+{BOOL:EliteAPI.Shields}
+{BOOL:EliteAPI.Supercruise}
+{BOOL:EliteAPI.FlightAssist}
+{BOOL:EliteAPI.Hardpoints}
+{BOOL:EliteAPI.Winging}
+{BOOL:EliteAPI.Lights}
+{BOOL:EliteAPI.CargoScoop}
+{BOOL:EliteAPI.SilentRunning}
+{BOOL:EliteAPI.Scooping}
+{BOOL:EliteAPI.SrvHandbreak}
+{BOOL:EliteAPI.SrvTurrent}
+{BOOL:EliteAPI.SrvNearShip}
+{BOOL:EliteAPI.SrvDriveAssist}
+{BOOL:EliteAPI.MassLocked}
+{BOOL:EliteAPI.FsdCharging}
+{BOOL:EliteAPI.FsdCooldow}
+{BOOL:EliteAPI.LowFuel}
+{BOOL:EliteAPI.Overheating}
+{BOOL:EliteAPI.HasLatLong}
+{BOOL:EliteAPI.InDanger}
+{BOOL:EliteAPI.InInterdiction}
+{BOOL:EliteAPI.InMothership}
+{BOOL:EliteAPI.InFighter}
+{BOOL:EliteAPI.InSRV}
+{BOOL:EliteAPI.AnalysisMode}
+{BOOL:EliteAPI.NightVision}`
