@@ -24,9 +24,9 @@ To create a new command, press on the **edit profile** button, and then tap **ne
 
 Then, at *when I say*, type something like `charge frameshiftdrive`. 
 
-Navigate to `Other >` > `Advanced >` > `Execute an External Plugin Function`. Select EliteAPI, and press `OK`, this part of the command updates the data and loads it in VoiceAttack.  
+Navigate to `Other` > `Advanced` > `Execute an External Plugin Function`. Select *EliteAPI*, and press `OK`, this part of the command updates the data and loads it in VoiceAttack.  
 
-Click on `Other >` > `Advanced >` > `Begin a Conditional (If Statement) Block > ` > `Single Condition`. Now, you should be in the *True/False (Boolean)* tab, if you're not, navigate to that tab.
+Click on `Other` > `Advanced` > `Begin a Conditional (If Statement) Block` > `Single Condition`. Now, you should be in the *True/False (Boolean)* tab, if you're not, navigate to that tab.
 
 Enter `{EliteAPI.MASSLOCKED}` at Variable Name, and make sure you've `A Value` and `False` selected. Press `OK`.
 
