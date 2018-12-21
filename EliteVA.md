@@ -28,7 +28,7 @@ Navigate to `Other` > `Advanced` > `Execute an External Plugin Function`. Select
 
 Click on `Other` > `Advanced` > `Begin a Conditional (If Statement) Block` > `Single Condition`. Now, you should be in the *True/False (Boolean)* tab, if you're not, navigate to that tab.
 
-Enter `{EliteAPI.MASSLOCKED}` at Variable Name, and make sure you've `A Value` and `False` selected. Press `OK`.
+Enter `{EliteAPI.MASSLOCKED}` at *Variable Name*, and make sure you've `A Value` and `False` selected. Press `OK`.
 
 Finally, we can add the pressing `J` (or whatever your keybinding for jumping is) part. Go to `Key Press`, record your key, and press `OK`.
 
