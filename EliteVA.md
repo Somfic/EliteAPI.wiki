@@ -37,7 +37,8 @@ Okay, now everything should be set up. This command updates the values, then che
 Now head out into the void and test it out!
 
 ## Supported tokens
-`{BOOL:EliteAPI.Docked}
+
+{BOOL:EliteAPI.Docked}
 {BOOL:EliteAPI.Landed}
 {BOOL:EliteAPI.Gear}
 {BOOL:EliteAPI.Shields}
@@ -65,4 +66,11 @@ Now head out into the void and test it out!
 {BOOL:EliteAPI.InFighter}
 {BOOL:EliteAPI.InSRV}
 {BOOL:EliteAPI.AnalysisMode}
-{BOOL:EliteAPI.NightVision}`
+{BOOL:EliteAPI.NightVision}
+{INT:EliteAPI.Pips.Systems}
+{INT:EliteAPI.Pips.Engines}
+{INT:EliteAPI.Pips.Weapons}
+{INT:EliteAPI.Firegroup}
+{INT:EliteAPI.GuiFocus}
+{DEC:EliteAPI.Fuel}
+{DEC:EliteAPI.Cargo}
