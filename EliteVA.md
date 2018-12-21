@@ -73,4 +73,5 @@ Now head out into the void and test it out!
 {INT:EliteAPI.Firegroup}
 {INT:EliteAPI.GuiFocus}
 {DEC:EliteAPI.Fuel}
-{DEC:EliteAPI.Cargo}```
+{DEC:EliteAPI.Cargo}
+```
