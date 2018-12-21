@@ -2,13 +2,13 @@
 EliteAPI is also a [VoiceAttack](http://voiceattack.com) plugin, called EliteVA.
 
 ##  Installation
-Copy both [`EliteVA.dll`](https://github.com/EliteAPI/EliteAPI/releases) **and** [`Newtonsoft.Json.dll`](https://github.com/EliteAPI/EliteAPI/releases) to your VoiceAttack Apps directory. Usually, you can find that directory at these locations: 
+Copy both [`EliteVA.dll`](https://github.com/EliteAPI/EliteAPI/releases) **and** [`Newtonsoft.Json.dll`](https://github.com/EliteAPI/EliteAPI/releases) to a new folder in your VoiceAttack Apps directory. Usually, you can find that directory at these locations: 
 
 Usual installation: `C:\Program Files (x86)\VoiceAttack\Apps`
 
 Steam installation: `C:\Program Files (x86)\Steam\steamapps\common\VoiceAttack\Apps` 
 
-**_Make sure you create a new folder in the Apps folder, you can name it anything, otherwise the plugin will not be detected by VA!_**
+**_Make sure you create a new folder in the Apps folder, you can name it anything. Otherwise the plugin will not be detected by VoiceAttack!_**
 
 You'll also have to Enable Plugin Support in VoiceAttack in order for plugins to be, well, supported. After having enabled this option, you have to restart VoiceAttack.
 
