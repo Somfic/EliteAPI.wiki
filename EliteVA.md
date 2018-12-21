@@ -37,7 +37,7 @@ Okay, now everything should be set up. This command updates the values, then che
 Now head out into the void and test it out!
 
 ## Supported tokens
-Note that when working with If Statements, only bools are supported and the Variable name differs: {BOOL:EliteAPI.Docked} would become {EliteAPI.Docked}.
+Note that when working with If Statements, only bools are supported and the Variable name differs: `{BOOL:EliteAPI.Docked}` would become `{EliteAPI.Docked}`.
 
 ```{BOOL:EliteAPI.Docked}
 {BOOL:EliteAPI.Landed}
