@@ -38,7 +38,7 @@ Now head out into the void and test it out!
 
 ## Supported tokens
 
-{BOOL:EliteAPI.Docked}
+```{BOOL:EliteAPI.Docked}
 {BOOL:EliteAPI.Landed}
 {BOOL:EliteAPI.Gear}
 {BOOL:EliteAPI.Shields}
@@ -73,4 +73,4 @@ Now head out into the void and test it out!
 {INT:EliteAPI.Firegroup}
 {INT:EliteAPI.GuiFocus}
 {DEC:EliteAPI.Fuel}
-{DEC:EliteAPI.Cargo}
+{DEC:EliteAPI.Cargo}```
