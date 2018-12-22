@@ -7,4 +7,4 @@ It's rather simple, navigate to your [VoiceAttack installation folder](https://g
 **_Note that if you do not create an EliteVA.ini file, EliteVA will use the standard directory_**
 
 ## Update within VoiceAttack
-If you want to update the custom path without restarting VoiceAttack, that is possible too. Create a new command, and add an `Execute an External Plugin Function` block. Select `EliteAPI` and in the *plugin context* panel, write `updatejournal`. Now, EliteVA will open `EliteVA.ini` again, and look for the custom path.
+If you want to update the custom path without restarting VoiceAttack, that is possible too. Create a new command, and add an `Execute an External Plugin Function` block. Select `EliteAPI` and in the *plugin context* panel, write `updatejournal`. When you now trigger this command, EliteVA will open `EliteVA.ini` again, and look for the custom path and Journals.
