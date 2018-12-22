@@ -39,7 +39,8 @@ Now head out into the void and test it out!
 ## Supported tokens
 Note that when working with If Statements, only bools are supported and the Variable name differs: `{BOOL:EliteAPI.Docked}` would become `{EliteAPI.Docked}`.
 
-```{BOOL:EliteAPI.Docked}
+```
+{BOOL:EliteAPI.Docked}
 {BOOL:EliteAPI.Landed}
 {BOOL:EliteAPI.Gear}
 {BOOL:EliteAPI.Shields}
