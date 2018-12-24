@@ -129,6 +129,7 @@ Returns the current firegroup.
 
 {INT:EliteAPI.GuiFocus}
 Returns the current focussed panel.
+
 | Number  | UI |
 | --- | --- |
 | 0  | No focus  | 
