@@ -46,58 +46,28 @@ The following tokens are supported. All information comes from the `Status.json`
 | {BOOL:EliteAPI.SrvNearShip} | Returns true when the SRV turrent cannot be deployed, thus the SRV being close to the ship. |
 | {BOOL:EliteAPI.SrvDriveAssist} | Returns true whenever the player has drive assist enabled in their SRV. |
 | {BOOL:EliteAPI.MassLocked} | If the ship is mass locked, this will return true. |
+| {BOOL:EliteAPI.FsdCharging} | If the frameshiftdrive is charging up for a jump, this will return true. |
+| {BOOL:EliteAPI.FsdCooldow} | Returns true when the frameshiftdrive is cooling down. |
+| {BOOL:EliteAPI.LowFuel} | If the ship is low on fuel (<25%), this token will say true. |
+| {BOOL:EliteAPI.Overheating} | If the ship's overheating this will return true. |
+| {BOOL:EliteAPI.HasLatLong} | Will return true when latitude and longitude on a planet are available. |
+| {BOOL:EliteAPI.InDanger} | Returns true if the player is in combat/danger. |
+| {BOOL:EliteAPI.InInterdiction} | If the player is being interdicted, this will return true. It will not return true in the case of the player interdicting another ship. |
+| {BOOL:EliteAPI.InMothership} | If the player is in the mothership, and thus not in a fighter/srv, this will return true. |
+| {BOOL:EliteAPI.InFighter} | Returns true when the player is in a fighter. |
+| {BOOL:EliteAPI.InSRV} | Returns true when the player is in a SRV. |
+| {BOOL:EliteAPI.AnalysisMode} | Returns true if the ship's current mode is in analysis mode, and thus not in combat mode. |
+| {BOOL:EliteAPI.NightVision} | Returns true when night vision is enabled. (*Currently bugged, Frontier is working on it*) |
+| {INT:EliteAPI.Pips.Systems} | Returns a number [0-8] for the amount of pips designated for systems/shields. |
+| {INT:EliteAPI.Pips.Engines} | Returns a number [0-8] for the amount of pips designated for the engines. |
+| {INT:EliteAPI.Pips.Weapons} | Returns a number [0-8] for the amount of pips designated for weapons/hardpoints. |
+| {INT:EliteAPI.Firegroup} | Returns the current firegroup. |
+| {INT:EliteAPI.GuiFocus} | Returns the [current focussed panel](). |
+| {DEC:EliteAPI.Fuel} | The amount of fuel the ship currently has. |
+| {DEC:EliteAPI.Cargo} | The number of tonnes of cargo currently being transported by the ship. |
+| --- | --- |
 
-### {BOOL:EliteAPI.FsdCharging}
-If the frameshiftdrive is charging up for a jump, this will return true.
-
-### {BOOL:EliteAPI.FsdCooldow}
-Returns true when the frameshiftdrive is cooling down.
-
-### {BOOL:EliteAPI.LowFuel}
-If the ship is low on fuel (<25%), this token will say true.
-
-### {BOOL:EliteAPI.Overheating}
-If the ship's overheating this will return true.
-
-### {BOOL:EliteAPI.HasLatLong}
-Will return true when latitude and longitude on a planet are available.
-
-### {BOOL:EliteAPI.InDanger}
-Returns true if the player is in combat/danger.
-
-### {BOOL:EliteAPI.InInterdiction}
-If the player is being interdicted, this will return true. It will not return true in the case of the player interdicting another ship.
-
-### {BOOL:EliteAPI.InMothership}
-If the player is in the mothership, and thus not in a fighter/srv, this will return true.
-
-### {BOOL:EliteAPI.InFighter}
-Returns true when the player is in a fighter.
-
-### {BOOL:EliteAPI.InSRV}
-Returns true when the player is in a SRV.
-
-### {BOOL:EliteAPI.AnalysisMode}
-Returns true if the ship's current mode is in analysis mode, and thus not in combat mode.
-
-### {BOOL:EliteAPI.NightVision}
-Returns true when night vision is enabled. (*Currently bugged, Frontier is working on it*)
-
-### {INT:EliteAPI.Pips.Systems}
-Returns a number [0-8] for the amount of pips designated for systems/shields.
-
-{INT:EliteAPI.Pips.Engines}
-Returns a number [0-8] for the amount of pips designated for the engines.
-
-{INT:EliteAPI.Pips.Weapons}
-Returns a number [0-8] for the amount of pips designated for weapons/hardpoints.
-
-{INT:EliteAPI.Firegroup}
-Returns the current firegroup.
-
-{INT:EliteAPI.GuiFocus}
-Returns the current focussed panel.
-
+### Current focussed panel codes
 | Number  | UI |
 | --- | --- |
 | 0  | No focus  | 
@@ -112,9 +82,3 @@ Returns the current focussed panel.
 | 9  | FSS mode |
 | 10  | SAA mode | 
 | 11  | Codex |
-
-### {DEC:EliteAPI.Fuel}
-The amount of fuel the ship currently has.
-
-### {DEC:EliteAPI.Cargo}
-The number of tonnes of cargo currently being transported by the ship.
