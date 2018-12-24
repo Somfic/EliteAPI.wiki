@@ -65,7 +65,6 @@ The following tokens are supported. All information comes from the `Status.json`
 | {INT:EliteAPI.GuiFocus} | Returns the [current focussed panel](). |
 | {DEC:EliteAPI.Fuel} | The amount of fuel the ship currently has. |
 | {DEC:EliteAPI.Cargo} | The number of tonnes of cargo currently being transported by the ship. |
-| --- | --- |
 
 ### Current focussed panel codes
 | Number  | UI |
