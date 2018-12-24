@@ -2,7 +2,7 @@
 EliteAPI is also a [VoiceAttack](http://voiceattack.com) plugin, codename EliteVA.
 
 ##  Installation
-Unzip the [installation files](https://github.com/EliteAPI/EliteAPI/releases) to a new folder in your VoiceAttack Apps directory. Usually, you can find that directory at these locations: 
+Unzip the [EliteVA.zip](https://github.com/EliteAPI/EliteAPI/releases) to a new folder in your VoiceAttack Apps directory. Usually, you can find that directory at these locations: 
 
 Usual installation: `C:\Program Files (x86)\VoiceAttack\Apps`
 
