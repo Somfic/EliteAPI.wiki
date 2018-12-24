@@ -27,57 +27,25 @@ Note that when working with If Statements, token syntax changes: `{BOOL:EliteAPI
 
 The following tokens are supported. All information comes from the `Status.json` file, also located in the Journals directory.
 
-### {BOOL:EliteAPI.Docked}
-This will return true when the player is docked at a station.
-
-
-### {BOOL:EliteAPI.Landed}
-This will return true when the player is currently landed on a landable planet.
-
-### {BOOL:EliteAPI.Gear}
-This token will return true whenever the landing gear has been lowered.
-
-### {BOOL:EliteAPI.Shields}
-Returns true only if the ship's shields are online. Note that this is only true or false, and not a percentage.
-
-### {BOOL:EliteAPI.Supercruise}
-Returns true when in supercruise.
-
-### {BOOL:EliteAPI.FlightAssist}
-Will return true if the ship has flight assist enabled.
-
-### {BOOL:EliteAPI.Hardpoints}
-Returns true if the ship's hardpoints (or weapons) are deployed.
-
-### {BOOL:EliteAPI.Winging}
-If the player is currently in a wing, this token will return true.
-
-### {BOOL:EliteAPI.Lights}
-When the ship's lights are turned on, this will return true.
-
-### {BOOL:EliteAPI.CargoScoop}
-Returns true whenever the cargo scoop is open.
-
-### {BOOL:EliteAPI.SilentRunning}
-If the Commander has silent running enabled, this will return true.
- 
-### {BOOL:EliteAPI.Scooping}
-Returns true whenever the ship is scooping fuel from a star.
-
-### {BOOL:EliteAPI.SrvHandbreak}
-This token returns true whenever the handbreak on the SRV is being used.
-
-### {BOOL:EliteAPI.SrvTurrent}
-If the turrent is being controlled by the player, this token will return true.
-
-### {BOOL:EliteAPI.SrvNearShip}
-Returns true when the SRV turrent cannot be deployed, thus the SRV being close to the ship.
-
-### {BOOL:EliteAPI.SrvDriveAssist}
-Returns true whenever the player has drive assist enabled in their SRV.
-
-### {BOOL:EliteAPI.MassLocked}
-If the ship is mass locked, this will return true.
+| Token |  Explanation |
+| --- | --- |
+| {BOOL:EliteAPI.Docked} | This will return true when the player is docked at a station. |
+| {BOOL:EliteAPI.Landed} | This will return true when the player is currently landed on a landable planet. |
+| {BOOL:EliteAPI.Gear} | This token will return true whenever the landing gear has been lowered. |
+| {BOOL:EliteAPI.Shields} | Returns true only if the ship's shields are online. Note that this is only true or false, and not a percentage. |
+| {BOOL:EliteAPI.Supercruise} | Returns true when in supercruise. |
+| {BOOL:EliteAPI.FlightAssist} | Will return true if the ship has flight assist enabled. |
+| {BOOL:EliteAPI.Hardpoints} | Returns true if the ship's hardpoints (or weapons) are deployed. |
+| {BOOL:EliteAPI.Winging} | If the player is currently in a wing, this token will return true. |
+| {BOOL:EliteAPI.Lights} | When the ship's lights are turned on, this will return true. |
+| {BOOL:EliteAPI.CargoScoop} | Returns true whenever the cargo scoop is open. |
+| {BOOL:EliteAPI.SilentRunning} | If the Commander has silent running enabled, this will return true. |
+| {BOOL:EliteAPI.Scooping} | Returns true whenever the ship is scooping fuel from a star. |
+| {BOOL:EliteAPI.SrvHandbreak} | This token returns true whenever the handbreak on the SRV is being used. |
+| {BOOL:EliteAPI.SrvTurrent} | If the turrent is being controlled by the player, this token will return true. |
+| {BOOL:EliteAPI.SrvNearShip} | Returns true when the SRV turrent cannot be deployed, thus the SRV being close to the ship. |
+| {BOOL:EliteAPI.SrvDriveAssist} | Returns true whenever the player has drive assist enabled in their SRV. |
+| {BOOL:EliteAPI.MassLocked} | If the ship is mass locked, this will return true. |
 
 ### {BOOL:EliteAPI.FsdCharging}
 If the frameshiftdrive is charging up for a jump, this will return true.
