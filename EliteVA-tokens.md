@@ -1,6 +1,6 @@
 # EliteVA tokens
 
-VoiceAttack uses variables in the form of [tokens](https://forum.voiceattack.com/smf/index.php?topic=31.0). EliteVA enables you to use a number of tokens which can tell you a lot about the current state of your ship. You can find the full list of available tokens [further down](https://github.com/EliteAPI/EliteAPI/wiki/EliteVA#supported-tokens).
+VoiceAttack uses variables in the form of [tokens](https://forum.voiceattack.com/smf/index.php?topic=31.0). EliteVA enables you to use a number of tokens which can tell you a lot about the current state of your ship. You can find the full list of available tokens [further down](https://github.com/EliteAPI/EliteAPI/wiki/EliteVA-tokens#supported-tokens).
 
 ## Example
 ### Check whether we're mass locked before jumping
