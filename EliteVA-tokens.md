@@ -129,20 +129,20 @@ Returns the current firegroup.
 
 {INT:EliteAPI.GuiFocus}
 Returns the current focussed panel.
-| Number  | UI | ? |
-| --- | --- | --- |
-| 0  | No focus  | 'Normal' view |
-| 1  | Internal panel | Right panel |
-| 2  | External panel | Left panel |
-| 3  | Comms panel | Top-left panel |
-| 4  | Roles panel | Bottom panel |
-| 5  | Station services | |
-| 6  | Galaxy map | |
-| 7  | System map | |
-| 8  | Orrery | |
-| 9  | FSS mode | |
-| 10  | SAA mode | |
-| 11  | Codex | |
+| Number  | UI |
+| --- | --- |
+| 0  | No focus  | 
+| 1  | Internal panel |
+| 2  | External panel | 
+| 3  | Comms panel |
+| 4  | Roles panel | 
+| 5  | Station services | 
+| 6  | Galaxy map | 
+| 7  | System map | 
+| 8  | Orrery | 
+| 9  | FSS mode |
+| 10  | SAA mode | 
+| 11  | Codex |
 
 ### {DEC:EliteAPI.Fuel}
 The amount of fuel the ship currently has.
