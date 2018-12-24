@@ -1,0 +1,65 @@
+# EliteVA tokens
+
+VoiceAttack uses variables in the form of [tokens](https://forum.voiceattack.com/smf/index.php?topic=31.0). EliteVA enables you to use a number of tokens which can tell you a lot about the current state of your ship. You can find the full list of available tokens [further down](https://github.com/EliteAPI/EliteAPI/wiki/EliteVA#supported-tokens).
+
+## Example
+### Check whether we're mass locked before jumping
+Let's say the Commander wants to jump to another system, after having undocked from a station. We could just have VoiceAttack press the `J` key and let the game display the error message, or, we can take matters in our own hands.
+
+To create a new command, press on the **edit profile** button, and then tap **new command**. 
+
+Then, at *when I say*, type something like `charge frameshiftdrive`. 
+
+Navigate to `Other` > `Advanced` > `Execute an External Plugin Function`. Select *EliteAPI*, and press `OK`, this part of the command updates the data and loads it in VoiceAttack.  
+
+Click on `Other` > `Advanced` > `Begin a Conditional (If Statement) Block` > `Single Condition`. Now, you should be in the *True/False (Boolean)* tab, if you're not, navigate to that tab.
+
+Enter `{EliteAPI.MASSLOCKED}` at *Variable Name*, and make sure you've `A Value` and `False` selected. Press `OK`.
+
+Finally, we can add the pressing `J` (or whatever your keybinding for jumping is) part. Go to `Key Press`, record your key, and press `OK`.
+
+Okay, now everything should be set up. This command updates the values, then checks whether we're massed locked by checking the value called `EliteAPI.MASSLOCKED`, and if we're not, it will press our jumping key. If you'd like to you can of course expand this command by having VA respond back to you when we're massed lock using an `else statement`. You could also check `{EliteAPI.Supercruise}` to make sure we're in normal space. 
+
+Now head out into the void and test it out!
+
+## Supported tokens
+Note that when working with If Statements, only bools are supported and the Variable name differs: `{BOOL:EliteAPI.Docked}` would become `{EliteAPI.Docked}`.
+
+```
+{BOOL:EliteAPI.Docked}
+{BOOL:EliteAPI.Landed}
+{BOOL:EliteAPI.Gear}
+{BOOL:EliteAPI.Shields}
+{BOOL:EliteAPI.Supercruise}
+{BOOL:EliteAPI.FlightAssist}
+{BOOL:EliteAPI.Hardpoints}
+{BOOL:EliteAPI.Winging}
+{BOOL:EliteAPI.Lights}
+{BOOL:EliteAPI.CargoScoop}
+{BOOL:EliteAPI.SilentRunning}
+{BOOL:EliteAPI.Scooping}
+{BOOL:EliteAPI.SrvHandbreak}
+{BOOL:EliteAPI.SrvTurrent}
+{BOOL:EliteAPI.SrvNearShip}
+{BOOL:EliteAPI.SrvDriveAssist}
+{BOOL:EliteAPI.MassLocked}
+{BOOL:EliteAPI.FsdCharging}
+{BOOL:EliteAPI.FsdCooldow}
+{BOOL:EliteAPI.LowFuel}
+{BOOL:EliteAPI.Overheating}
+{BOOL:EliteAPI.HasLatLong}
+{BOOL:EliteAPI.InDanger}
+{BOOL:EliteAPI.InInterdiction}
+{BOOL:EliteAPI.InMothership}
+{BOOL:EliteAPI.InFighter}
+{BOOL:EliteAPI.InSRV}
+{BOOL:EliteAPI.AnalysisMode}
+{BOOL:EliteAPI.NightVision}
+{INT:EliteAPI.Pips.Systems}
+{INT:EliteAPI.Pips.Engines}
+{INT:EliteAPI.Pips.Weapons}
+{INT:EliteAPI.Firegroup}
+{INT:EliteAPI.GuiFocus}
+{DEC:EliteAPI.Fuel}
+{DEC:EliteAPI.Cargo}
+```
