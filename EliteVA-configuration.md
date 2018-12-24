@@ -1,4 +1,4 @@
-# EliteVA.ini
+# EliteVA configuration
 In the case of having your Player Journals in another folder than the default one, you can make use of the `EliteVA.ini` file.
 
 ## Usage
