@@ -30,6 +30,7 @@ The following tokens are supported. All information comes from the `Status.json`
 ### {BOOL:EliteAPI.Docked}
 This will return true when the player is docked at a station.
 
+
 ### {BOOL:EliteAPI.Landed}
 This will return true when the player is currently landed on a landable planet.
 
