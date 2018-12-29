@@ -2,6 +2,9 @@
 
 VoiceAttack uses variables in the form of [tokens](https://forum.voiceattack.com/smf/index.php?topic=31.0). EliteVA enables you to use a number of tokens which can tell you a lot about the current state of your ship. You can find the full list of available tokens [further down](https://github.com/EliteAPI/EliteAPI/wiki/EliteVA-tokens#supported-tokens).
 
+## Usage
+The standard syntax for tokens in Voice Attack is as follows: `{<Type>:<Name>}`. So, if we have an interger token with the name Cargo, that holds the amount of cargo we have in our ship, it'd be `{INT:Cargo}`. You can use these everywhere, from Voice Attack's text-to-speech feature to conditions in commands.
+
 ## Example
 ### Check whether we're mass locked before jumping
 Let's say the Commander wants to jump to another system, after having undocked from a station. We could just have VoiceAttack press the `J` key and let the game display the error message, or, we can take matters in our own hands.
