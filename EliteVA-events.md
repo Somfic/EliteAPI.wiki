@@ -10,3 +10,6 @@ EliteVA supports all in-game events that have been added to EliteAPI. A full lis
 Every station has an no-firezone were fireing your weapons is strictly prohibited. We can help the player by warning them if we have our weapons deployed whenever we enter one.
 
 Create a new command, and name it `((EliteAPI.ReceiveText))`, we can uncheck the *when I say box*, to make sure we don't accidentally trigger the command ourselves. Now, EliteVA will run this command every time we receive a text in-game. We can check for what the text says, by using the parameter `{TXT:EliteAPI.Event.Message_Localised)`. Create a new conditional block, and check whether the text is `No fire zone entered.`. If that's the case, check `EliteAPI.Hardpoints`, and if that's true, we can warn the user.
+
+## Full list of events
+We aim to make every event available. You can check the full list of events [here](http://hosting.zaonce.net/community/journal/v22/Journal_Manual_v22.pdf). 
