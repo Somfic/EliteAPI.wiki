@@ -67,7 +67,7 @@ The following tokens are supported. All information comes from the `Status.json`
 | {INT:EliteAPI.Firegroup} | Returns the current firegroup. |
 | {INT:EliteAPI.GuiFocus} | Returns the [current focussed panel](https://github.com/EliteAPI/EliteAPI/wiki/EliteVA-tokens#current-focussed-panel-codes). |
 | {DEC:EliteAPI.Fuel} | The amount of fuel the ship currently has. |
-| {DEC:EliteAPI.FuekReservoir} | The amount of fuel the ship currently has in its reservoir. |
+| {DEC:EliteAPI.FuelReservoir} | The amount of fuel the ship currently has in its reservoir. |
 | {DEC:EliteAPI.Cargo} | The number of tonnes of cargo currently being transported by the ship (INT:EliteAPI.Cargo in 2.0.0.0). |
 
 ### Current focussed panel codes
